@@ -83,7 +83,7 @@ Flask application (app.py)
   +--> psutil reads runtime/system metrics
 ```
 
-## Syllabus mapping and honest project scope
+Syllabus mapping and honest project scope
 
 | Syllabus area | Demonstration |
 |---|---|
@@ -92,7 +92,7 @@ Flask application (app.py)
 | Cloud application deployment concepts | Running a web service in a repeatable Python environment |
 | Virtualization concepts | Discuss how this app could be packaged into a container or deployed on a VM |
 
-**Scope note:** This no-Docker version is a local monitoring application. It does not itself create virtual machines, use a hypervisor, or deploy to a public cloud. Explain virtualization and cloud deployment as concepts and future extensions; do not claim that this local version demonstrates containerization.
+Scope note: This no-Docker version is a local monitoring application. It does not itself create virtual machines, use a hypervisor, or deploy to a public cloud. Explain virtualization and cloud deployment as concepts and future extensions; do not claim that this local version demonstrates containerization.
 
 ## Suggested demo
 1. Start the app in VS Code.
